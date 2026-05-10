@@ -46,6 +46,11 @@
 }
 
 
+.intro-text .tempo {
+    color:#1a47c2;
+    text-decoration: none;
+}
+
 .intro-text a {
     color:white;
     text-decoration: none;
@@ -65,4 +70,44 @@
 
 .btn:hover {
     background: #386687;
+}
+
+.features {
+    padding: 100px 80px;
+    background: #f5f5f5;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.feature-box {
+    flex: 1;
+}
+
+/* ICON STYLE (IMPORTANT) */
+.icon i {
+    font-size: 70px;
+    color: #3a8ecb;
+    margin-bottom: 25px;
+}
+
+/* TITLE */
+.feature-box h3 {
+    font-size: 26px;
+    color: #3a8ecb;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* TEXT */
+.feature-box p {
+    font-size: 17px;
+    color: #777;
+    line-height: 1.7;
 }
