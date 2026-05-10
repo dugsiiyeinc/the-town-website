@@ -46,6 +46,11 @@
 }
 
 
+.intro-text .tempo {
+    color:#1a47c2;
+    text-decoration: none;
+}
+
 .intro-text a {
     color:white;
     text-decoration: none;
@@ -66,3 +71,4 @@
 .btn:hover {
     background: #386687;
 }
+
