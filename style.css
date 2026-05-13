@@ -88,6 +88,10 @@ body {
   border-radius: 40px;
   backdrop-filter: blur(4px);
 }
+html {
+  scroll-behavior: smooth;
+}
+
 .down-arrow {
   position: absolute;
   bottom: 30px;
