@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* SECTION BACKGROUND  */
+.tm-parallax-2 {
+  background: url("https://templatemo.com/templates/templatemo_525_the_town/img/the-town-bg-02.jpg") center center no-repeat;
+  background-size: cover;
+  padding: 120px 0;
+  color: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* CONTAINER — NO BACKGROUND COLOR */
+.tm-container-contact {
+  width: 80%;
+  margin: auto;
+  background: transparent;
+}
+
+/* TITLE */
+.tm-contact-title {
+  font-size: 56px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+/* WHITE LINE */
+.tm-contact-line {
+  width: 90%;
+  height: 2px ;
+  background: #ffffff;
+  margin-bottom: 35px;
+}
+
+/* DESCRIPTION */
+.tm-contact-desc {
+  max-width: 900px;
+  line-height: 1.8;
+  font-size: 18px;
+  margin-bottom: 60px;
+}
+
+/* FLEX ROWS */
+.tm-contact-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px;
+  flex-wrap: wrap;
+}
+
+/* ICON + TEXT */
+.tm-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+}
+
+.tm-contact-item i {
+  font-size: 48px; /* large icons like screenshot */
+}
+
+/* SUBSCRIBE BOX */
+.tm-subscribe {
+  display: flex;
+  gap: 15px;
+}
+
+.tm-subscribe input {
+  width: 320px;
+  padding: 14px 18px;
+  border: 2px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.tm-subscribe input::placeholder {
+  color: #ffffff;
+}
+
+.tm-subscribe button {
+  padding: 14px 28px;
+  border: none;
+  background: #ffffff;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* COPYRIGHT */
+.tm-copy {
+  margin-top: 80px;
+  font-size: 14px;
+  text-align: center;
+}
