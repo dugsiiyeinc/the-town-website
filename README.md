@@ -1,6 +1,9 @@
+Waxaan kuu daray qaybta mahadcelinta si README-ga uu u noqdo mid professional ah oo dhamaystiran.
+
+````md
 # README.md
 
-## The Town – Responsive Landing Page Website
+## The Town Responsive Landing Page Website
 
 ### Overview
 
@@ -19,7 +22,6 @@ This project helped improve practical skills in responsive web design, teamwork,
 * Mobile menu toggle functionality
 * Clean and modern user interface
 
-
 ## Technologies Used
 
 * HTML5
@@ -29,7 +31,7 @@ This project helped improve practical skills in responsive web design, teamwork,
 
 ## Project Structure
 
-```bash id="0zfr5z"
+```bash
 project-folder/
 │
 ├── index.html
@@ -44,8 +46,7 @@ project-folder/
     ├── gallery-tn-04.jpg
     ├── gallery-tn-05.jpg
     └── gallery-tn-06.jpg
-```
-
+````
 
 ## How to Run the Project
 
@@ -53,7 +54,6 @@ project-folder/
 2. Open the project folder in VS Code or any code editor.
 3. Open the `index.html` file in your browser.
 4. For better performance, use Live Server in VS Code.
-
 
 ## Team Collaboration
 
@@ -73,12 +73,18 @@ The website is fully responsive and compatible with:
 
 The design inspiration for this project was taken from TemplateMo templates and customized for learning and practice purposes.
 
+## Acknowledgement
+
+We would like to sincerely thank Dugsiiye Community for their support, encouragement, and contribution to our learning journey throughout the development of this project.
 
 ## Authors
 
 * Mustaf Mukhtaar
-* hussein idris 
+* Hussein Diris
 
 ## License
 
 This project is created for educational and practice purposes only.
+
+```
+```
