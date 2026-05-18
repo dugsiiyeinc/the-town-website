@@ -77,7 +77,7 @@ The design inspiration for this project was taken from TemplateMo templates and 
 ## Authors
 
 * Mustaf Mukhtaar
-* hussein idris
+* hussein idris 
 
 ## License
 
